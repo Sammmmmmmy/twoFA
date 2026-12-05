@@ -1,3 +1,24 @@
+## 使用
+
+密钥不写在代码里，放在独立的配置文件：
+
+```bash
+cp config.example.js config.js   # 复制模板
+# 编辑 config.js，填入 name / secret
+node index.js
+```
+
+`config.js` 已被 `.gitignore` 排除，**不会被提交**。仓库里只保留不含密钥的 `config.example.js`。
+
+输出示例：
+
+```
+吴钊颖	418524	剩余 30s
+周忠鑫	988449	剩余 30s
+```
+
+---
+
 # twoFA
 github最近开启了2FA认证，需要我们用2FA验证APP/插件扫码或输入serect_key，获取动态密码验证
 
